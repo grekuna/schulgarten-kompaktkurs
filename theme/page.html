@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{page_title}} · {{course_title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:{{accent}}}</style>
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="topbar">
+  <button class="menu-toggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Menü</span></button>
+  <a class="brand" href="index.html">{{course_title}}</a>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Kursteile">
+    <a class="side-home" href="index.html">Übersicht</a>
+    <ol>
+{{nav}}
+    </ol>
+  </nav>
+  <main id="main">
+{{main}}
+  </main>
+</div>
+<div class="lightbox" hidden><img alt=""><button aria-label="Schliessen">×</button></div>
+<script src="site.js"></script>
+</body>
+</html>
